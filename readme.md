@@ -1,0 +1,1 @@
+ working on a simple online shopping application. Task is to manage product details, shopping cart and order information using Git.
